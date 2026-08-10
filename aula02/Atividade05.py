@@ -1,0 +1,1 @@
+#Criar um algoritimo que recebe um número pelo input, o algoritimo precisa mostrar o antecessor e o posterior do numero
